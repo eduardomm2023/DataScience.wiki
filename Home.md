@@ -1,2 +1,2 @@
 Welcome to the DataScience wiki!
-![](consejos.jfif)
+![Imagen de consejos](consejos.jfif)
